@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #13131f;
+}
+
+.app {
+  display: flex;
+}
+
+.main {
+  margin-left: 220px;
+  padding: 30px;
+  color: white;
+  width: 100%;
+}
